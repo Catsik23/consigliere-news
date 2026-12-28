@@ -6,9 +6,9 @@
 <body>
   <div style="text-align: center;">
     <h1>Forbidden</h1>
-    <p id="REQUEST-DATE">Datetime: 2026-12-27 23:22:24 +0000</p>
-    <p id="REQUEST-IP">IP: 52.154.133.141</p>
-    <p id="REQUEST-ID">ID: OM1UoAHA9a61</p>
+    <p id="REQUEST-DATE">Datetime: 2026-12-28 03:49:28 +0000</p>
+    <p id="REQUEST-IP">IP: 9.234.14.245</p>
+    <p id="REQUEST-ID">ID: Sng4t96feW21</p>
     <p id="ORIGIN-ID"></p>
     <p>If you are not a bot, please copy the report and send it to our support team.</p>
     <p><button onclick="copy()">Copy</button></p>
